@@ -23,6 +23,7 @@
     }
   ],
   "environment": {
-      "qx.nativeScrollBars": true
+      "qx.nativeScrollBars": true,
+      "qx.data.marshal.Json.breakOnNonPojos": true
   }
 }

@@ -68,8 +68,8 @@ qx.Theme.define("ville.theme.fluent.Brand1",
     CompoundBrandStroke : ville.global.color.Brand[80],
     CompoundBrandStrokeHover : ville.global.color.Brand[70],
     CompoundBrandStrokePressed : ville.global.color.Brand[60],
-    "Brand Shadow AmbientRest" : "#0000004d",
-    "Brand Shadow KeyRest" : "#00000040",
+    "Brand Shadow Ambient" : "#0000004d",
+    "Brand Shadow Key" : "#00000040",
 
     // used in table code
     "table-header-cell" : "red",

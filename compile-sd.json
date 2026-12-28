@@ -16,7 +16,8 @@
   "defaultTarget": "source",
   "locales": ["en"],
   "environment": {
-      "qx.icontheme": "Tango"
+      "qx.icontheme": "Tango",
+      "qx.data.marshal.Json.breakOnNonPojos": true
   },
   "applications": [
     {

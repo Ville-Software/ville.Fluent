@@ -1269,7 +1269,7 @@ qx.Theme.define("ville.theme.fluent.Decoration",
       
       style :
       {
-        color : "black"
+        color : "NeutralForeground1Hover"
       }
     },
     
@@ -1289,7 +1289,7 @@ qx.Theme.define("ville.theme.fluent.Decoration",
       
       style :
       {
-        color : "black"
+        color : "NeutralForeground1Hover"
       }
     },
     
@@ -1305,7 +1305,7 @@ qx.Theme.define("ville.theme.fluent.Decoration",
     {     
       style :
       {
-        color : "black"
+        color : "NeutralForeground1Hover"
       }
     },
    
@@ -1329,7 +1329,7 @@ qx.Theme.define("ville.theme.fluent.Decoration",
       
       style :
       {
-        color : "black"
+        color : "NeutralForeground1Hover"
       }
     },
 
@@ -1347,10 +1347,10 @@ qx.Theme.define("ville.theme.fluent.Decoration",
         width: 1,
         color: "white-box-border",
         radius: 3,
-        backgroundColor : "white",
+        backgroundColor : "NeutralBackground1",
         shadowLength: 0,
         shadowBlurRadius : 0,
-        shadowColor : "#999999"
+        shadowColor : "Neutral Shadow Ambient"
       }
     },    
 
@@ -1589,7 +1589,7 @@ qx.Theme.define("ville.theme.fluent.Decoration",
       
       style :
       {
-        color : "#dbb1b1"
+        color : "PaletteRedBorder2"
       }
     },
 
@@ -2217,8 +2217,8 @@ qx.Theme.define("ville.theme.fluent.Decoration",
     {
     	include: "select-column-order",
     	style : {
-	        color : "black",
-	        innerColor: "black"
+	        color : "NeutralForeground1Hover",
+	        innerColor: "NeutralForeground1Hover"
     	}
     },
 

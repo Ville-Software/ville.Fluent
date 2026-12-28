@@ -4,7 +4,8 @@
       "qx.icontheme": [
          "Tango",
          "Oxygen"
-      ]
+      ],
+      "qx.data.marshal.Json.breakOnNonPojos": true
    },
    "applications": [
       {

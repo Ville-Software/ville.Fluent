@@ -169,8 +169,10 @@ qx.Theme.define("ville.theme.fluent.ColorDark",
     "Brand Shadow Key" : "#00000040",
 
 
-    // from light version - may need to change
-    "PaletteRedBorder2" : ville.global.color.Red.Primary,
+    PaletteGreenBackground3 : "#107c10",
+    PaletteDarkOrangeBackground3 : "#da3b01",
+    PaletteRedBorder2 : ville.global.color.Red.Primary,
+    PaletteRedBackground3 : ville.global.color.Red.Primary,
     
 
 

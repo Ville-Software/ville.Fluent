@@ -22,11 +22,9 @@ qx package install Ville-Software/ville.Fluent
 Alternatively, download and add the `ville.theme` folder to your project. Reference it in your `compile.json` as a standalone theme (`ville.theme.Fluent` or `ville.theme.FluentDark`), or extend the `ville.theme.fluent` theme classes (`Appearance`, `Decoration`, `Font`, `Color`, etc.).
 
 <!-- DEMOS -->
-## Demos
+## Demo
 
-[Demo](https://ville-software.github.io/ville.Fluent/published/wax/)
-
-[WidgetBrowser](https://ville-software.github.io/ville.Fluent/published/widgetbrowser/)
+Using Qooxdoo's [WidgetBrowser](https://qooxdoo.org/qxl.packagebrowser/#Ville-Software~ville.Fluent~Demos~WidgetBrowser)
 
 <!-- ROADMAP -->
 ## Roadmap
