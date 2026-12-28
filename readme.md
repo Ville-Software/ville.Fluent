@@ -12,14 +12,21 @@
 <!-- GETTING STARTED -->
 ## Using the Theme in your Application
 
-Use Qooxdoo's package (qx pkg) discovery and installation system. Other option is to download and add the ville.theme folder to your project. Reference it in your compile.json as a stand alone theme, or update your project's theme to extend the ville.theme.fluent theme classes (Appearance, Decoration, Font, Color, etc).  
+Use Qooxdoo's package (`qx package`) discovery and installation system:
+
+```sh
+qx package update
+qx package install Ville-Software/ville.Fluent
+```
+
+Alternatively, download and add the `ville.theme` folder to your project. Reference it in your `compile.json` as a standalone theme (`ville.theme.Fluent` or `ville.theme.FluentDark`), or extend the `ville.theme.fluent` theme classes (`Appearance`, `Decoration`, `Font`, `Color`, etc.).
 
 <!-- DEMOS -->
 ## Demos
 
-[Demo](https://sqville.github.io/ville.Fluent/published/wax/)
+[Demo](https://ville-software.github.io/ville.Fluent/published/wax/)
 
-[WidgetBrowser](https://sqville.github.io/ville.Fluent/published/widgetbrowser/)
+[WidgetBrowser](https://ville-software.github.io/ville.Fluent/published/widgetbrowser/)
 
 <!-- ROADMAP -->
 ## Roadmap
