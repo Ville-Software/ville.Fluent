@@ -6,7 +6,7 @@
 ## Benefits
 
 * Adheres to Fluent UI design principles
-* Uses [design tokens](https://fluent2.microsoft.design/design-tokens) and [theme designer](https://react.fluentui.dev/?path=/docs/theme-theme-designer--page)
+* Uses [design tokens](https://fluent2.microsoft.design/design-tokens) and [theme designer](https://storybooks.fluentui.dev/react/?path=/docs/theme-theme-designer--docs)
 * SVG based, [fluentui system icons](https://github.com/microsoft/fluentui-system-icons)
 
 <!-- GETTING STARTED -->
@@ -25,13 +25,6 @@ Alternatively, download and add the `ville.theme` folder to your project. Refere
 ## Demo
 
 Using Qooxdoo's [WidgetBrowser](https://qooxdoo.org/qxl.packagebrowser/#Ville-Software~ville.Fluent~Demos~WidgetBrowser)
-
-<!-- ROADMAP -->
-## Roadmap
-
-* Full design (In Progress) - Wax demo showing the majority of qx ui widgets leveraging FluentUI design patterns.
-* WidgetBrowser design (Completed) - Out of the box, qxl.widgetbrowser version of the theme.
-* Architecture Review (Not Started) - Evaluate how best to package underlying features - i.e. ville.global (FluentUI's design tokens), ville.wax.MEmbed, ville.theme.MImage, and ville.wax.MTabView.
 
 <!-- LICENSE -->
 ## License
